@@ -3,4 +3,5 @@
 * Add a GUI to insert special symbols and typeset constructs
 * Migrate the design document sections to the wiki
 * Allow copy selected text as image
+* Change theme options to follow Qt principles
 * Add syntax highlighting, such as detecting and bolding matrices, allowing error highlighting
