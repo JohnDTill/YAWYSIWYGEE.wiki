@@ -1,7 +1,7 @@
-One feature of the YAWYSIWYGEE editor is evaluation of substitution commands. For example, typing in "\pi" and hitting space will result in "\pi" being deleted and the symbol 'π' being inserted. There are three categories of substitutions commands: 
-1. Simple '\\' commands which insert various mathematical unicode symbols
+One feature of the YAWYSIWYGEE editor is evaluation of substitution commands. There are three categories of substitutions commands: 
+1. Simple '\\' commands which insert various mathematical unicode symbols, e.g. typing "\pi" and hitting space will result in "\pi" being deleted and the symbol 'π' being inserted
 2. Short ad hoc commands which convert a combination of symbols to a unicode symbol, e.g. typing "<-" will result in a substitution to '←'
-3. Commands to insert typesetting constructs
+3. Commands to insert typesetting constructs, e.g. "\mat{2}{1}" results in creation of a 2x1 matrix.
 
 # Unicode '\\' commands
 
@@ -20,6 +20,7 @@ Commands for typeset constructs are implemented in an ad hoc fashion. Such comma
 * \\_^
 * \\bigsum
 * \\binom
+* \\cases
 * \\frac
 * \\mat
 * \\sqrt
