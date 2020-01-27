@@ -7,4 +7,6 @@ The escape symbol will be used to indicate the start of a construct, and the ope
 
 Not every argument will be parsed as a SubPhrase. Some arguments contain information about the Construct being parsed, e.g. to be parsed unambigously, a matrix must indicate the number of rows or columns it contains. In this case we store both so that [A B; C D] has a string representation ⁜⊞⏴2⏵⏴2⏵⏴A⏵⏴B⏵⏴C⏵⏴D⏵.
 
+It is permissible to escape the special symbols. If a user entered "x = 3 ⁜ 2" in a document, the string representation would be "x = 3 ⁜⁜ 2". Hopefully the obscurity of the symbols chosen will prevent this from happening often, but it is accounted for in the parser.
+
 This is the basic strategy behind serializing the tree, and the rest is specific details for Construct classes.
