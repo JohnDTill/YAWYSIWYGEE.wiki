@@ -19,7 +19,7 @@ Let there be n+1 elements The independent variables are the horizontal padding �
 
 ## Fraction
 
-A fraction construct is shown in Figure \ref{fig:layout_fraction}. There are parameters $\Delta_v$ and $\Delta_h$ to specify vertical and horizontal buffers from the fraction bar.
+A fraction construct is shown below. There are parameters Δᵥ and Δₕ to specify vertical and horizontal buffers from the fraction bar.
 
 ![Fraction Layout](https://raw.githubusercontent.com/JohnDTill/YAWYSIWYGEE/master/Wiki/Images/LayoutFraction.svg)
 
