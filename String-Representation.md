@@ -9,4 +9,4 @@ Not every argument will be parsed as a SubPhrase. Some arguments contain informa
 
 It is permissible to escape the special symbols. If a user entered "x = 3 ⁜ 2" in a document, the string representation would be "x = 3 ⁜⁜ 2". Hopefully the obscurity of the symbols chosen will prevent this from happening often, but it is accounted for in the parser.
 
-This is the basic strategy behind serializing the tree, and the rest is specific details for Construct classes.
+This is the basic strategy behind serializing the tree, and the rest is specific details for Construct classes. A list of all the construct codes is given in a [LibreOffice spreadsheet](https://github.com/JohnDTill/YAWYSIWYGEE/blob/master/TypesetWidget/meta/TableConstructCodes.ods), although the table is not used as an input for code generation.
