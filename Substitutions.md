@@ -26,5 +26,4 @@ Commands for typeset constructs are implemented in an ad hoc fashion. Such comma
 * \\mat
 * \\sqrt
 
-*DO THIS: improve construct substitution parsing*
-*DO THIS: generate these from a table w/ min and max args?*
+A list of shorthand commands is given in a [LibreOffice spreadsheet](https://github.com/JohnDTill/YAWYSIWYGEE/blob/master/TypesetWidget/meta/TableConstructCodes.ods), although the table is not currently used for code generation.
