@@ -10,3 +10,6 @@ The direction of the project should proceed to make YAWYSIWYGEE more useful whil
 3. **Fix visual ambiguity of scripts**: Right now it is hard to determine if the cursor is in a script base or to the left of the script construct. Word fixes this problem by giving SubPhrases a gray highlight when the cursor is inside. Another option is to make it so that scripts do not have a base SubPhrase, but rather read size values to the left to determine placement.
 4. **Layout improvements**: The layout system doesn't always look right, so more thought should be put into layout formulas. Possibly look to TeX for inspiration.
 5. **Source mapping**: Syntax and error highlighting cues will come from a parser external to this project. Such a parser will examine the serialized representation. Prerequisite to highlighting is a method of mapping source indices to the document tree.
+6. **Advanced IDE features**: Auto-completion, syntax highlighting including static analysis, context-menu options, etc.
+* Think about commenting. Commenting can easily be supported in a language by parsing typical patterns e.g. `//COMMENT\n` or `/*COMMENT*/`, but the experience might be better with a comment construct, e.g. change the background style.
+* Think about an alignment feature. Systems of equations look better aligned, e.g. how LaTeX would format `x + y &= 4 \\ 2x + y &= 5`.
