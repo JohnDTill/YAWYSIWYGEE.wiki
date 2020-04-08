@@ -3,7 +3,7 @@ YAWYSIWYGEE aims to allow typesetting of valid mathematical notations with a mod
 
 ### Roadmap
 
-The direction of the project should proceed to make YAWYSIWYGEE more useful while adhering its ideal.
+The direction of the project should proceed to make YAWYSIWYGEE more useful while adhering to its ideal.
 
 1. **Refactor**: Much time has been spent hacking out new features to verify their viability, so refactoring next will ease the path to future additions.
 2. **Clarify the memory model**: Which actions should directly modify the document, and which actions should route through the Cursor class to make changes?
