@@ -13,3 +13,7 @@ The direction of the project should proceed to make YAWYSIWYGEE more useful whil
 6. **Advanced IDE features**: Auto-completion, syntax highlighting including static analysis, context-menu options, etc.
 * Think about commenting. Commenting can easily be supported in a language by parsing typical patterns e.g. `//COMMENT\n` or `/*COMMENT*/`, but the experience might be better with a comment construct, e.g. change the background style.
 * Think about an alignment feature. Systems of equations look better aligned, e.g. how LaTeX would format `x + y &= 4 \\ 2x + y &= 5`.
+
+Minor
+* Limit should be a standalone construct? Right now it is an underscripted word, so the representation is `⁜w⏴lim⏵⏴UNDERSCRIPT⏵`. I think the underscript *always* requires an arrow for a valid limit, `⁜w⏴lim⏵⏴ARG1→ARG2⏵`. If this is true, then the arrow could be absorbed into the construct: `⁜w⏴lim⏵⏴ARG1⏵⏴ARG2⏵`.
+* Single integrals should be separate from multiple integrals? Currently all integrals have two optional arguments for a subscript and a superscript, but I don't think multiple integrals will ever have a superscript. 
