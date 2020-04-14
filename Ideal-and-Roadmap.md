@@ -16,7 +16,7 @@ The direction of the project should proceed to make YAWYSIWYGEE more useful whil
 * Add a mode to record macros for end-to-end testing, benchmarking, and leak detection.
 
 Minor
-* Limit should be a standalone construct? Right now it is an underscripted word, so the representation is `⁜w⏴lim⏵⏴UNDERSCRIPT⏵`. I think the underscript *always* requires an arrow for a valid limit, `⁜w⏴lim⏵⏴ARG1→ARG2⏵`. If this is true, then the arrow could be absorbed into the construct: `⁜w⏴lim⏵⏴ARG1⏵⏴ARG2⏵`.
+* Limit should be a standalone construct? Right now it is an underscripted word, so the representation is `⁜w⏴lim⏵⏴UNDERSCRIPT⏵`. I think the underscript *always* requires an arrow for a valid limit, `⁜w⏴lim⏵⏴ARG1→ARG2⏵`. If this is true, then the arrow could be absorbed into the construct: `⁜l⏴ARG1⏵⏴ARG2⏵`.
 * Single integrals should be separate from multiple integrals? Currently all integrals have two optional arguments for a subscript and a superscript, but I don't think multiple integrals will ever have a superscript.
 * Integral characters are at a bad angle, so they are rotated in the construct paint() methods. This is an awkward solution.
 * The Text implementation could be better. Inheriting from QGraphicsTextItem is probably overkill.
