@@ -14,6 +14,7 @@ The direction of the project should proceed to make YAWYSIWYGEE more useful whil
 * Think about commenting. Commenting can easily be supported in a language by parsing typical patterns e.g. `//COMMENT\n` or `/*COMMENT*/`, but the experience might be better with a comment construct, e.g. change the background style.
 * Think about an alignment feature. Systems of equations look better aligned, e.g. how LaTeX would format `x + y &= 4 \\ 2x + y &= 5`.
 * Add a mode to record macros for end-to-end testing, benchmarking, and leak detection.
+* Update serialization to use conformant [MathBran](https://github.com/JohnDTill/MathBran).
 
 Minor
 * Limit should be a standalone construct? Right now it is an underscripted word, so the representation is `⁜w⏴lim⏵⏴UNDERSCRIPT⏵`. I think the underscript *always* requires an arrow for a valid limit, `⁜w⏴lim⏵⏴ARG1→ARG2⏵`. If this is true, then the arrow could be absorbed into the construct: `⁜l⏴ARG1⏵⏴ARG2⏵`.
