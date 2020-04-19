@@ -1,5 +1,3 @@
-# Design Hack: Scripts
-## Note: this design still needs to be implemented
 Scripts are wily little bastards. There are three ways to make them respond to layout updates, and they are all *wrong*.
 
 The way it was originally done in YAWYSIWYGEE is to have a body as part of the script construct. So `x²` was represented with `⁜^⏴x⏵⏴2⏵`, and the script position can update whenever the height of the body changes. However, using the body dimensions to set the script position is not appropriate- the script does not necessarily apply to the body, only the rightmost term. The folly of this approach can be seen below:
