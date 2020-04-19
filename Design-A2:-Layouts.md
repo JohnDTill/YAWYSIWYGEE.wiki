@@ -1,3 +1,7 @@
+[Previous - Design A1: Parser](https://github.com/JohnDTill/YAWYSIWYGEE/wiki/Design-A1:-Parser)
+
+# Design A2: Layouts
+
 Whenever a document is loaded or modified, the placement of elements in the QGraphicsScene needs to be updated so that the elements arranged appropriately. We can figure out coordinates for each element in its parent element coordinates. Elements will often be vertically aligned, but some elements will have a vertical offset, for example a superscripted element "x^2" is vertically aligned so that the unscripted text is vertically centered. Thus elements have 3 size dimensions: the width <i>w</i>, the distance upward from the horizontal line <i>u</i>, and the distance downward from the horizontal line <i>d</i>. This is shown in below:
 
 ![Layout Variables](https://raw.githubusercontent.com/JohnDTill/YAWYSIWYGEE/master/Wiki/Images/LayoutElementDimensions.svg)
