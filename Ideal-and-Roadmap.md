@@ -17,8 +17,6 @@ The direction of the project should proceed to make YAWYSIWYGEE more useful whil
 * Update serialization to use conformant [MathBran](https://github.com/JohnDTill/MathBran).
 
 Minor
-* Limit should be a standalone construct? Right now it is an underscripted word, so the representation is `⁜w⏴lim⏵⏴UNDERSCRIPT⏵`. I think the underscript *always* requires an arrow for a valid limit, `⁜w⏴lim⏵⏴ARG1→ARG2⏵`. If this is true, then the arrow could be absorbed into the construct: `⁜l⏴ARG1⏵⏴ARG2⏵`.
-* Single integrals should be separate from multiple integrals? Currently all integrals have two optional arguments for a subscript and a superscript, but I don't think multiple integrals will ever have a superscript.
-* Integral characters are at a bad angle, so they are rotated in the construct paint() methods. This is an awkward solution.
+* Integral characters are at a bad angle, so they are rotated in the construct paint() methods. This is an awkward solution, and doesn't work for multiple integrals.
 * The Text implementation could be better. Inheriting from QGraphicsTextItem is probably overkill.
 * CursorView implementation could be optimized.
