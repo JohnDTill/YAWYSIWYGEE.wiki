@@ -9,3 +9,5 @@ YAWYSIWYGEE has grown to be quite a complicated editor which ties many features 
 </ol>
 
 The design series will consider YAWYSIWYGEE's components in this order in the hopes of effectively communicating the architecture.
+
+[Next - Design A0: Document Data Structure](https://github.com/JohnDTill/YAWYSIWYGEE/wiki/Design-A0:-Document-Data-Structure)
