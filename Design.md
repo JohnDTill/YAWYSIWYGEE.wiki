@@ -1,5 +1,3 @@
-# Design of YAWYSIWYGEE
-
 YAWYSIWYGEE has grown to be quite a complicated editor which ties many features together cohesively. The first attempts to build it were unsuccessful, but the project finally gained traction with the following strategy:
 
 <ol type="A">
