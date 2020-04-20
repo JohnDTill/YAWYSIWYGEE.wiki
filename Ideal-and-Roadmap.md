@@ -16,6 +16,7 @@ The direction of the project should proceed to make YAWYSIWYGEE more useful whil
 
 Minor
 * Integral characters are at a bad angle, so they are rotated in the construct paint() methods. This is an awkward solution, and doesn't work for multiple integrals.
+* Quivira is ~1.5MB and the latest WASM file is ~15MB, so using a subset of glyphs could have a substantial impact
 * The Text implementation could be better. Inheriting from QGraphicsTextItem is probably overkill.
 * CursorView implementation could be optimized.
 * MathBran source should be commented in SVGs and PNGs so that any shared images can easily be reconstructed.
