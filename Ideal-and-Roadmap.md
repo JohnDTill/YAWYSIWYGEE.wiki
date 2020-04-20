@@ -18,3 +18,5 @@ Minor
 * Integral characters are at a bad angle, so they are rotated in the construct paint() methods. This is an awkward solution, and doesn't work for multiple integrals.
 * The Text implementation could be better. Inheriting from QGraphicsTextItem is probably overkill.
 * CursorView implementation could be optimized.
+* MathBran source should be commented in SVGs and PNGs so that any shared images can easily be reconstructed.
+* The Typeset::Edit should have-a inherited QGraphicsView rather than inheriting QGraphicsview
