@@ -21,4 +21,4 @@ Minor
 * The Text implementation could be better. Inheriting from QGraphicsTextItem is probably overkill.
 * CursorView implementation could be optimized.
 * MathBran source should be commented in SVGs and PNGs so that any shared images can easily be reconstructed.
-* Add a Typeset::LineEdit
+* Add a Typeset::LineEdit. This would help enable a search feature, or use for forms.
