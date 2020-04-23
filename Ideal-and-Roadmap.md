@@ -14,6 +14,7 @@ Much time has been spent hacking out new features to verify their viability. The
 * Think about commenting. Commenting can easily be supported in a language by parsing typical patterns e.g. `//COMMENT\n` or `/*COMMENT*/`, but the experience might be better with a comment construct, e.g. change the background style.
 * Think about an alignment feature. Systems of equations look better aligned, e.g. how LaTeX would format `x + y &= 4 \\ 2x + y &= 5`.
 * Add a mode to record macros for end-to-end testing, benchmarking, and leak detection.
+* The generated WASM isn't friendly to use in web pages. As it stands, incorporating YAWYSIWYGEE into web apps would require a separate JS thrust.
 
 Minor
 * Integral characters are at a bad angle, so they are rotated in the construct paint() methods. This is an awkward solution, and doesn't work for multiple integrals. Also, for German and Russian users integrals should be the same layout as big operators, that is underscripts and overscripts instead of subscripts and superscripts.
